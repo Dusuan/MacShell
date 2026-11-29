@@ -39,8 +39,19 @@ purpose: it runs as its own process, so a shell crash can never take the lock wi
 
 Best icon pack for the shell: https://github.com/Scrimas/MacOS-Like
 
-> **Heads up:** this targets **Hyprland 0.55+ with a Lua config** (`hyprland.lua`) and a recent **Quickshell (0.3.x)**.
-> See [Requirements](#requirements) and [Known issues](#known-issues).
+> **Heads up:** this upstream project originally targeted **Hyprland 0.55+ with a Lua config** (`hyprland.lua`) and a recent **Quickshell (0.3.x)**.
+
+> [!IMPORTANT]
+> **DriftWM / Infinite Canvas Adaptation Note & Reference Implementation:**
+> If you are an AI agent or developer porting or adapting this shell to the **`driftwm`** Wayland compositor (or other non-Hyprland environments):
+> 1. Check **[`AGENTS.md`](./AGENTS.md)** for the complete architectural breakdown, compatibility matrix, and migration roadmap.
+> 2. **Check the local JES (Just Enough Shell) installation**: You can inspect the existing working `driftwm` shell installed on this system at `~/.config/quickshell/jes` (source at `~/just_enough_shell/`). Specifically, look at `~/.config/quickshell/jes/scripts/`:
+>    - `active_window-driftwm.sh`: Streams focused window via `driftwm msg subscribe --json`
+>    - `camera-driftwm.sh`: Streams camera `[x, y]` and `zoom` telemetry
+>    - `minimap-driftwm.sh`: Real-time canvas window geometry and inventory
+>    - `kb_layout-driftwm.sh`: Keyboard layout stream
+>    These scripts demonstrate how to bridge `driftwm`'s IPC into Quickshell smoothly without hardcoded Hyprland sockets.
+
 
 ## Screenshots
 

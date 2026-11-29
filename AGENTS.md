@@ -215,7 +215,7 @@ Item {
 Do not overwrite `~/.config/quickshell/jes`.
 Test MacShell in isolation by running:
 ```bash
-quickshell -c /home/dusuan/Projects/MacShell/MacShell
+quickshell -c /home/dusuan/git_projects/MacShell/MacShell
 ```
 or create a test launcher script:
 ```bash
@@ -226,7 +226,7 @@ or create a test launcher script:
 
 ## 6. Verification Checklist for the Next Agent
 
-- [ ] `quickshell -c /home/dusuan/Projects/MacShell/MacShell` starts without fatal QML import errors.
+- [ ] `quickshell -c /home/dusuan/git_projects/MacShell/MacShell` starts without fatal QML import errors.
 - [ ] Top `MacBar` renders on physical outputs (`DP-6` and `HDMI-A-2`) and stays anchored during canvas panning.
 - [ ] Active window title updates dynamically as focus moves across windows.
 - [ ] Bottom `MacDock` displays pinned apps and active dots for running processes.
